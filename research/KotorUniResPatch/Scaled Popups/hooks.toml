@@ -1,0 +1,135 @@
+# Shared centering dispatcher. The callback filters the constructor return
+# address before scaling. The original function then
+# centers the enlarged root against the active screen.
+[[hooks]]
+address = 0x0040A600
+type = "detour"
+function = "scaleCenteredPopup"
+original_bytes = [0x8B, 0x51, 0x0C, 0x56, 0x8B, 0x71, 0x18]
+exclude_from_restore = []
+
+[[hooks.parameters]]
+source = "ecx"
+type = "pointer"
+
+[[hooks.parameters]]
+source = "esp+0"
+type = "pointer"
+
+# Bark and pause dialogs are scaled once inside their constructors, immediately
+# after native GUI loading and their calls to the shared layout-finalizer. The
+# bark root is also centered against the active screen width.
+[[hooks]]
+address = 0x006A981F
+type = "detour"
+function = "scaleBarkPopup"
+original_bytes = [0x8D, 0x46, 0x04, 0x8B, 0x08]
+exclude_from_restore = []
+
+[[hooks.parameters]]
+source = "esi"
+type = "pointer"
+
+# Capture the status panel's authored geometry once at the end of construction,
+# then restore that baseline before each reusable ShowStatusSummary pass. This
+# lets the native routine rebuild dynamic rows without consuming scaled input.
+[[hooks]]
+address = 0x00627777
+type = "detour"
+function = "captureStatusSummary"
+original_bytes = [0x8B, 0x4E, 0x64, 0x33, 0xC0]
+exclude_from_restore = []
+
+[[hooks.parameters]]
+source = "esi"
+type = "pointer"
+
+[[hooks]]
+address = 0x00625C60
+type = "detour"
+function = "restoreStatusSummary"
+original_bytes = [0x55, 0x8B, 0xEC, 0x83, 0xE4, 0xF8]
+exclude_from_restore = []
+
+[[hooks.parameters]]
+source = "ecx"
+type = "pointer"
+
+[[hooks]]
+address = 0x006C04D7
+type = "detour"
+function = "scalePausePopup"
+original_bytes = [0x8B, 0x56, 0x08, 0x8B, 0x46, 0x04]
+exclude_from_restore = []
+
+[[hooks.parameters]]
+source = "esi"
+type = "pointer"
+
+# Every tracked popup reaches this base-panel destructor. Clear its native
+# geometry snapshot before the owner can be reconstructed or freed.
+[[hooks]]
+address = 0x0040CF70
+type = "detour"
+function = "clearTrackedPopup"
+original_bytes = [0x6A, 0xFF, 0x68, 0x83, 0x48, 0x71, 0x00]
+exclude_from_restore = []
+
+[[hooks.parameters]]
+source = "ecx"
+type = "pointer"
+
+# Scale the runtime-built status popup and all children that already exist when
+# the game applies its measured root rectangle.
+[[hooks]]
+address = 0x0040A5A0
+type = "detour"
+function = "scaleStatusSummarySetRect"
+original_bytes = [0x83, 0xEC, 0x10, 0x8B, 0x44, 0x24, 0x14]
+exclude_from_restore = []
+
+[[hooks.parameters]]
+source = "ecx"
+type = "pointer"
+
+[[hooks.parameters]]
+source = "esp+0"
+type = "pointer"
+
+[[hooks.parameters]]
+source = "esp+4"
+type = "pointer"
+
+# FixMessageLabel overwrites the final OK/Cancel extents. Filter the hot button
+# setter by its return address and repair only those and the status button.
+[[hooks]]
+address = 0x00417A20
+type = "detour"
+function = "scaleMessageBoxButtonSetRect"
+original_bytes = [0x83, 0xEC, 0x30, 0x53, 0x55]
+exclude_from_restore = []
+
+[[hooks.parameters]]
+source = "ecx"
+type = "pointer"
+
+[[hooks.parameters]]
+source = "esp+0"
+type = "pointer"
+
+[[hooks.parameters]]
+source = "esp+4"
+type = "pointer"
+
+# Resolution controls are populated after the common layout-finalizer, so keep
+# the proven late hook after display-mode enumeration.
+[[hooks]]
+address = 0x006E0BFD
+type = "detour"
+function = "scaleLateResolutionPopup"
+original_bytes = [0x8D, 0x4C, 0x24, 0x34, 0x89, 0x9E, 0x0C, 0x08, 0x00, 0x00]
+exclude_from_restore = []
+
+[[hooks.parameters]]
+source = "esi"
+type = "pointer"

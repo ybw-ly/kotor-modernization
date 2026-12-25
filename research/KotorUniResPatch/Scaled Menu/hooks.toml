@@ -1,0 +1,58 @@
+# Scale menu panels after their layout and named child controls are loaded.
+#
+# CSWGuiPanel::StopLoadFromLayout is called by most menu constructors after
+# StartLoadFromLayout and all FUN_0040B930 named-control binds. This is higher
+# and more direct than hooking CSWGuiExtent::Load or every CSWGuiControl::Load,
+# and it leaves the HUD minimap EXTENT hook at 0x00409E4D alone.
+[[hooks]]
+address = 0x0040B8F0
+type = "detour"
+function = "scaleMenuPanelTree"
+original_bytes = [0x56, 0x8B, 0xF1, 0xF6, 0x46, 0x44, 0x02]
+exclude_from_restore = []
+
+[[hooks.parameters]]
+source = "ecx"
+type = "pointer"
+
+# The loading constructor reapplies its 0x60 centering flags after the panel
+# tree has been scaled. Correct only those late-set flags before drawing; the
+# panel-tree owner already controls the root, border, and all child rectangles.
+[[hooks]]
+address = 0x0067AB09
+type = "detour"
+function = "prepareLoadingScreenDraw"
+original_bytes = [0x8B, 0x46, 0x18, 0x0F, 0xBF, 0x48, 0x6E]
+exclude_from_restore = []
+
+[[hooks.parameters]]
+source = "esi"
+type = "pointer"
+
+# CSWGuiSlider::SetExtent rebuilds its thumb after every value/layout update.
+# Correct only the lbl_alignarr thumb after the native calculation completes.
+[[hooks]]
+address = 0x0041904D
+type = "detour"
+function = "fixAlignmentSliderThumb"
+original_bytes = [0x5F, 0x5E, 0x5D, 0x5B, 0x83, 0xC4, 0x20]
+exclude_from_restore = []
+
+[[hooks.parameters]]
+source = "esi"
+type = "pointer"
+
+# Pazaak hand cards are CSWGuiPazaakCard composites that the game refreshes
+# after the generic panel layout pass. Reapply exact scaled hand-card extents
+# before the Pazaak game panel draws so active/late-updated cards do not fall
+# back to vanilla 800x600 size.
+[[hooks]]
+address = 0x00680710
+type = "detour"
+function = "scalePazaakGameCards"
+original_bytes = [0x56, 0x8B, 0xF1, 0xD9, 0x86, 0xD8, 0x86, 0x00, 0x00]
+exclude_from_restore = []
+
+[[hooks.parameters]]
+source = "ecx"
+type = "pointer"

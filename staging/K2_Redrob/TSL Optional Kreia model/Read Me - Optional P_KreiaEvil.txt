@@ -1,0 +1,11 @@
+The model files in the main mod folder have the "diffuse 0.655 0.651 0.208" and "ambient 0.898 0.898 0.898" which gives the model illumination a greenish color. I think that the original artists made the models this color so that it balances the overly red environmental lighting of the final battle within the Trayus Core.
+
+These optional model files have the "diffuse" and "ambient" settings equal to "1 1 1" which gives the model illumination a white color. I created these models for use in other modules and environmental lights.
+
+Both sets of models have the same modified UVW maps that I created for use with the included texture files.
+
+Installation:
+Copy the P_KreiaEvil0hBB.mdl & .mdx and P_KreiaEvilBB.mdl & .mdx files from this "Optional Kreia model" folder into your game's Override folder and over write any existing files.
+
+Unistall:
+Delete the P_KreiaEvil0hBB.mdl & .mdx and P_KreiaEvilBB.mdl & .mdx files from your game's Override folder. Alternatively you can copy the modified greenish models from the "for TSL Override" folder into your game's Override folder and over write any existing files.

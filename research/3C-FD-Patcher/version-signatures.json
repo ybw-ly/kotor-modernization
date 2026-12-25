@@ -1,0 +1,28 @@
+{
+  "signatures": [
+    {
+      "name": "KOTOR 1 Steam",
+      "game": "kotor",
+      "offset": 4096,
+      "hex": "2E 7C 97 C8 E4 F2 0F CB AE 2D EB 5D 45 86 56 2B"
+    },
+    {
+      "name": "KOTOR 1 GOG",
+      "game": "kotor",
+      "offset": 4096,
+      "hex": "6A FF 68 A6 3E 71 00 64 A1 00 00 00 00 50 64 89"
+    },
+    {
+      "name": "KOTOR 2 Steam",
+      "game": "kotor2",
+      "offset": 4096,
+      "hex": "83 C4 04 89 45 EC C7 45 FC 00 00 00 00 83 7D EC"
+    },
+    {
+      "name": "KOTOR 2 GOG",
+      "game": "kotor2",
+      "offset": 4096,
+      "hex": "51 8B 55 E8 8B 4A 08 E8 D4 A3 24 00 8B 45 E8 8B"
+    }
+  ]
+}

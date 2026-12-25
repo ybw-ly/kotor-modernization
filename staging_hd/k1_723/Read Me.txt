@@ -1,0 +1,57 @@
+=========================================================================
+[K1] HIGH QUALITY SKYBOXES II - Add-On: Brotherhood of Shadows: Solomon's Revenge
+by Kexikus
+=========================================================================
+
+ABOUT:
+This is an add-on to "High Quality Skyboxes II" for K1 that replaces all skyboxes in silveredge9's Brotherhood of Shadows: Solomon's Revenge. https://deadlystream.com/files/file/761-brotherhood-of-shadow-solomons-revenge/
+
+You can find additional screenshot comparisons for this add-on here: https://kexikus.github.io/HQSkyboxes_k1_Comparison/bossr.html
+
+If you find any issues or have any other comments, please let me know and I'll see what can be done.
+
+INSTALLATION:
+You need to install both BOS:SR and the main High Quality Skyboxes II mod before installing this add-on!
+Simply copy all the files from this archive into your K1 Override folder and replace all files when asked to do so. If you ever want to uninstall this mod, make backups of the files you replace.
+Note: In order to experience all the changes, you need to load a savegame from before starting BOS:SR.
+
+UNINSTALLATION:
+Delete all those files again and restore the backups.
+
+PERMISSIONS:
+You may NOT redistribute any textures included in this archive without my explicit permission. You may however use all the models as long as you give me credit.
+
+CHANGELOG:
+2.0 Initial release of High Quality Skyboxes II
+
+CREDITS:
+This mod was created by Kexikus using mainly Terragen 4, Photoshop CS6 and 3ds Max as well as some After Effects. Additional tools used:
+
+KotOR Tool by Fred Tetra
+K-GFF by TK102
+MDL edit by bead-v
+MDLOps by ndix UR
+KOTORmax by bead-v
+tga2tpc by ndix UR
+
+Additional resources by:
+
+Andy Welder (https://www.renderosity.com/mod/freestuff/?item_id=67025): Dantooine tree model
+Animum (https://animium.com/2016/07/banyan-tree-3d-model): Yavin tree model
+Bioware: Taris buildings, Kashyyyk buildings, Kashyyyk tree textures, Manaan building textures, Hammerhead cruiser model, Yavin ruins
+dandelO: grass shader Dantooine and Yavin, snow shader Dantooine
+Jeronimoe (https://www.moddb.com/mods/old-republic-at-war): BOS:SR Taris ship models
+Jorak Uln: Taris window texture
+killst4r (http://www.turbosquid.com/FullPreview/Index.cfm/ID/490485): Unknown World palm tree
+Martin Frank (https://archive3d.net/?a=download&id=599b7cfe): Yavin bush model
+Misha Winkler (http://www.mwvizwork.com/): Grass model Dantooine and Yavin
+Quanon: Additional Taris buildings, Unknown World crashed ship
+rhcreations (https://sketchfab.com/3d-models/aztec-pyramid-69b83dbcff70435485e449f47a87cb5d): Yavin temple
+Riccardo Faidutti (SCIFI 3D): Additional Taris buildings 
+Solarsystem Scope (https://www.solarsystemscope.com/textures/): Moon textures Dantooine, Unknown World and Ord Mandell, Yavin texture
+Tom Patterson (www.shadedrelief.com): Yavin cloud texture
+Veronica Bush (https://archive3d.net/?a=download&id=c01a5bdf): Yavin bush model
+Yughues (https://www.deviantart.com/yughues/art/Free-3D-branches-textures-02-284639287): Kashyyyk branch texture
+Unattributed (http://www.terragen.org/index.php?action=tpmod;dl=item608): Unknown World fern model
+
+THIS MOD IS NOT SUPPORTED BY LUCASARTS OR BIOWARE. USE THIS FILE AT YOUR OWN RISK. NEITHER THE AUTHOR OF THIS MOD NOR THE COMPANIES MENTIONED ABOVE ARE RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER WHEN USING THIS FILE.

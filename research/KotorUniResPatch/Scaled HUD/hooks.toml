@@ -1,0 +1,43 @@
+# Scale the complete HUD once, at the end of CSWGuiMainInterface construction.
+# StopLoadFromLayout and all named-control binding have completed here, so every
+# rectangle is still the original 800x600 template. Module changes update HUD
+# state but do not reload this layout; resolution changes reconstruct the HUD
+# through this constructor.
+[[hooks]]
+address = 0x0068D38E
+type = "detour"
+function = "scaleHudControls"
+original_bytes = [0x8B, 0x8C, 0x24, 0xCC, 0x01, 0x00, 0x00]
+exclude_from_restore = []
+
+[[hooks.parameters]]
+source = "esi"
+type = "pointer"
+
+# Action/item mouseover titles are recalculated by UpdateActionDescription after
+# the entry hook runs. Rescale only that volatile title pair after the game's
+# internal layout update has rewritten it back to 800x600 coordinates.
+[[hooks]]
+address = 0x00686F77
+type = "detour"
+function = "scaleHudActionDescription"
+original_bytes = [0x8B, 0x54, 0x24, 0x08, 0x8D, 0x4C, 0x24, 0x0C]
+exclude_from_restore = []
+
+[[hooks.parameters]]
+source = "esi"
+type = "pointer"
+
+# Area-transition prompts are constructed outside CSWGuiMainInterface, then
+# stored on the interface manager at +0x94. Center the owner rect after the
+# constructor returns so the module name and icon move as one unit.
+[[hooks]]
+address = 0x00632E38
+type = "detour"
+function = "scaleAreaTransitionPrompt"
+original_bytes = [0x89, 0x83, 0x94, 0x00, 0x00, 0x00]
+exclude_from_restore = []
+
+[[hooks.parameters]]
+source = "eax"
+type = "pointer"

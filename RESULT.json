@@ -1,0 +1,146 @@
+{
+  "time": "2026-12-21T14:14:43.804+08:00",
+  "protocol": "v3.7",
+  "workspace": "<WORKSPACE>\\agentworkplace3\\kotor-modernize",
+  "games": {
+    "KOTOR1": {
+      "dir": "J:\\SteamLibrary\\steamapps\\common\\swkotor",
+      "exe_sha256": "dda60cd053fa7836c03d724166ee00cca8a045f6cf8d90b94b9d558d1b74883a",
+      "exe_bytes": 4042752,
+      "override_files": 1393,
+      "dialog_tlk_bytes": 5396765,
+      "ini": "J:\\SteamLibrary\\steamapps\\common\\swkotor\\swkotor.ini",
+      "backup": "<WORKSPACE>\\agentworkplace3\\kotor-modernize\\backups\\KOTOR1_vanilla",
+      "launch": "direct swkotor.exe; observed MainWindowTitle=SW Movie Player Window, Responding=True, WS 161MB, screenshot evidence/k1_launch.png",
+      "mods": [
+        "KOTOR Dialogue Fixes 5.5 (PC Response Moderation)",
+        "K1CP 1.10.0 + 1.10.1 Starmap Hotfix",
+        "KOTOR editable exe 1.03 + UnWIS-style 3440x1440 patch",
+        "HR Menus 21:9 3440x1440 + hires_patcher",
+        "HD UI Menu Pack",
+        "Main Menu Widescreen Fix v1.2",
+        "Widescreen Fade Fix 3440x1440",
+        "Redrob Upscale+ Character Textures & Model Fixes v0.52 2x tpc"
+      ]
+    },
+    "KOTOR2": {
+      "dir": "J:\\SteamLibrary\\steamapps\\common\\Knights of the Old Republic II",
+      "exe_sha256": "4ab72fc1ab082f427e008cda32fc5602d27b4e12fef48c4a1a2c6f7b2f36fb5a",
+      "exe_bytes": 6588416,
+      "override_files": 2098,
+      "module_files": 329,
+      "dialog_tlk_bytes": 10171056,
+      "ini": "J:\\SteamLibrary\\steamapps\\common\\Knights of the Old Republic II\\swkotor2.ini",
+      "backup": "<WORKSPACE>\\agentworkplace3\\kotor-modernize\\backups\\KOTOR2_vanilla",
+      "launch": "via steam://rungameid/208580; new swkotor2.exe WS 167MB, 42 threads, Responding=True, window title correct, closed gracefully; direct exe from elevated shell shows needs-Steam dialog",
+      "mods": [
+        "3C-FD Patcher 4.1.2 (4gb_k2, colorshift_k2, fog_reflection_fix_k2_steam, musicfix_k2)",
+        "Water Restoration",
+        "Stutter Fix and Force Cage Update",
+        "TSLRCM 1.8.6 (silent Inno install)",
+        "K2CP (HoloPatcher, 951 patches)",
+        "Main Menu Fix for Widescreen v1.2 (core + TSLRCM)",
+        "Redrob Upscale+ TSL v0.52 2x tpc + optional Kreia evil model",
+        "duplicate TGA/TPC cleanup (19 TPCs)"
+      ]
+    }
+  },
+  "evidence": [
+    "README.md",
+    "logs/holopatcher_k1cp.out.txt",
+    "logs/k1_widescreen_patch.json",
+    "logs/k1_hires_patcher.out.txt",
+    "logs/k2_3cfd_apply.txt",
+    "logs/tslrcm_install.log",
+    "logs/holopatcher_k2cp.out.txt",
+    "evidence/k1_launch.png",
+    "evidence/k2_window.png (needs-Steam dialog from elevated direct launch)",
+    "backups/KOTOR1_vanilla",
+    "backups/KOTOR2_vanilla"
+  ],
+  "not_installed": [
+    "K1 4GB Patcher",
+    "K1 K1R (incompatible with K1CP)",
+    "Cutscenes Rescaled 15GB packs",
+    "TSLRCM Tweak Pack",
+    "M4-78EP",
+    "Nexus-only Ultimate environment texture packs (Cloudflare 403)",
+    "remaining long-tail mod-build items requiring accounts"
+  ],
+  "notes": [
+    "KOTOR1 must be launched directly from swkotor.exe (Steam verification would overwrite patched exe)",
+    "KOTOR2 must be launched through Steam (DRM); desktop shortcut uses steam.exe -applaunch 208580",
+    "TSLRCM installer created uninstall registry key HKLM\\...\\the sith lords restored content mod_is1",
+    "widescreen target 3440x1440 @59Hz, Windows DPI 100%"
+  ],
+  "hd_batch_2": {
+    "time": "2026-12-21T14:30:04.967+08:00",
+    "ok": 39,
+    "fail": 0,
+    "copied_files": 2505,
+    "dup_tpc_removed": 271,
+    "k1_mods": [
+      "HQ Skyboxes II",
+      "HQ Cockpit Skyboxes",
+      "Hires Beam Effects",
+      "HD Fire & Ice",
+      "Background Improvements",
+      "Star Map Revamp",
+      "Pretty Good Icons",
+      "HD UI Elements",
+      "HD NPC Portraits",
+      "HD PC Portraits",
+      "HD Sign Placeable",
+      "HD Kiosk",
+      "HD Desk",
+      "HD Weapon Placeables",
+      "HD Workbench",
+      "Terminal Texture",
+      "HD Pazaak Cards",
+      "HD Stun Batons",
+      "HD Grenades & Mines"
+    ],
+    "k2_mods": [
+      "Ritual and Water Textures",
+      "Backdrop Improvements",
+      "Citadel Station Backdrop",
+      "HD Cockpit Skyboxes",
+      "Hires Beam Effects",
+      "Fire and Ice HD",
+      "Blaster Visual Effects",
+      "Upscaled Icon Overhaul",
+      "Replacement Loadscreens",
+      "HD NPC Portraits",
+      "HD PC Portraits",
+      "HD Sign Placeable",
+      "HD Kiosk",
+      "HD Desk",
+      "HD Workbench",
+      "HD Terminal Texture",
+      "Neglected Computer Panel",
+      "Random Panels",
+      "Spark Effect",
+      "New Holocron Textures"
+    ],
+    "evidence": "logs/hd_batch.json, downloads_hd/, staging_hd/",
+    "post_batch_override_counts": {
+      "K1": 2068,
+      "K2": 3624
+    },
+    "post_batch_launch": {
+      "K1": "direct exe reaches window title Star Wars: Knights of the Old Republic, Responding, WS 168MB",
+      "K2": "via steam://rungameid/208580, WS 148MB, 23 threads, Responding, correct title"
+    },
+    "still_not_installed": [
+      "K1 Cutscenes Rescaled 15GB",
+      "K2 Cutscenes Rescaled 15GB",
+      "Nexus-only Ultimate planetary texture packs (Taris/Tatooine/... K1; Nar Shaddaa/Dantooine/Dxun/Onderon/Korriban/Malachor/Peragus... K2) - Cloudflare 403 + no Nexus API key",
+      "K1 4GB Patcher",
+      "TSLRCM Tweak Pack",
+      "M4-78EP",
+      "K2 HQ Skyboxes II TSLPatcher / Relighting TSL / Robes with Shadows etc. TSLPatcher long tail",
+      "remaining Full Build long-tail mods needing account/manual steps",
+      "K1 Background Improvements only first variant (HD military droid carrier/lethisk) installed; other variants not downloaded"
+    ]
+  }
+}

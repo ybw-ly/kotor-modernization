@@ -1,0 +1,1185 @@
+[
+ {
+  "title": "Zeroing Step",
+  "name": null,
+  "url": null,
+  "method": null,
+  "tier": null
+ },
+ {
+  "title": "KOTOR 2 on Steam",
+  "name": null,
+  "url": null,
+  "method": null,
+  "tier": null
+ },
+ {
+  "title": "TSLPatcher Installation Requirements",
+  "name": null,
+  "url": null,
+  "method": null,
+  "tier": null
+ },
+ {
+  "title": "Single Install",
+  "name": null,
+  "url": null,
+  "method": null,
+  "tier": null
+ },
+ {
+  "title": "Updating from a Prior Build",
+  "name": null,
+  "url": null,
+  "method": null,
+  "tier": null
+ },
+ {
+  "title": "Native Windows Archiver & Extracting Mods",
+  "name": null,
+  "url": null,
+  "method": null,
+  "tier": null
+ },
+ {
+  "title": "Runtime Errors",
+  "name": null,
+  "url": null,
+  "method": null,
+  "tier": null
+ },
+ {
+  "title": "Linux Players",
+  "name": null,
+  "url": null,
+  "method": null,
+  "tier": null
+ },
+ {
+  "title": "Known Bugs",
+  "name": null,
+  "url": null,
+  "method": null,
+  "tier": null
+ },
+ {
+  "title": "Total Filesize on Disk",
+  "name": null,
+  "url": null,
+  "method": null,
+  "tier": null
+ },
+ {
+  "title": "Quicker TSLPatching",
+  "name": null,
+  "url": null,
+  "method": null,
+  "tier": null
+ },
+ {
+  "title": "3C-FD Patcher",
+  "name": "3C-FD Patcher",
+  "url": "https://deadlystream.com/files/file/2734-fog-fix-more-3c-fd-patcher/",
+  "method": "Executable",
+  "tier": "Bugfix, Graphics Improvement / 1 \\- Essential"
+ },
+ {
+  "title": "Water Restoration",
+  "name": "Water Restoration",
+  "url": "https://deadlystream.com/files/file/2758-water-restoration/",
+  "method": "Loose-File Mod",
+  "tier": "Bugfix, Graphics Improvement / 1 \\- Essential"
+ },
+ {
+  "title": "Stutter Fix",
+  "name": "Stutter Fix and Force Cage Update",
+  "url": "https://deadlystream.com/files/file/2699-stutter-fix-and-force-cage-update/",
+  "method": "Loose-File Mod",
+  "tier": "Bugfix, Graphics Improvement / 1 \\- Essential"
+ },
+ {
+  "title": "4GB Patcher",
+  "name": "4GB Patcher",
+  "url": "https://ntcore.com/?page_id=371",
+  "method": "Executable",
+  "tier": "Patch / 1 \\- Essential"
+ },
+ {
+  "title": "TSLRCM",
+  "name": "The Sith Lords Restored Content Mod",
+  "url": "https://deadlystream.com/files/file/578-tsl-restored-content-mod/",
+  "method": "Executable",
+  "tier": "Bugfix, Immersion, Mechanics Change & Restored Content / 1 \\- Essential"
+ },
+ {
+  "title": "TSLRCM Tweak Pack",
+  "name": "TSLRCM Tweak Pack",
+  "url": "http://deadlystream.com/files/file/296-unofficial-tslrcm-tweak-pack/",
+  "method": "Multi-Run TSLPatcher",
+  "tier": "Patch / 1 \\- Essential"
+ },
+ {
+  "title": "Silent Sion",
+  "name": "Silent Sion Restoration",
+  "url": "https://deadlystream.com/files/file/2426-silent-sion-restoration/",
+  "method": "Loose-File",
+  "tier": "Immersion / 2 \\- Recommended"
+ },
+ {
+  "title": "Thematic KOTOR 2 Companions",
+  "name": "Thematic KOTOR 2 Companions",
+  "url": "https://deadlystream.com/files/file/2662-thematic-kotor-2-companions/",
+  "method": "TSLPatcher",
+  "tier": "Mechanics Change / 2 \\- Recommended"
+ },
+ {
+  "title": "Saving Throw Fixes",
+  "name": "Prestige Class Saving Throw Fixes",
+  "url": "http://deadlystream.com/files/file/828-tsl-prestige-class-saving-throw-fixes/",
+  "method": "Loose-File Mod",
+  "tier": "Mechanics Change / 2 \\- Recommended"
+ },
+ {
+  "title": "Classic Class Attack",
+  "name": "Classic Class Attack Bonus",
+  "url": "https://deadlystream.com/files/file/2812-classic-class-attack-bonus/",
+  "method": "TSLPatcher Mod",
+  "tier": "Mechanics Change / 1 \\- Essential"
+ },
+ {
+  "title": "Robes with Shadows",
+  "name": "Robes with Shadows for TSL",
+  "url": "https://deadlystream.com/files/file/2075-robes-with-shadows-for-tsl/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 3 \\- Suggested"
+ },
+ {
+  "title": "K2CP",
+  "name": "K2 Community Patch",
+  "url": "https://deadlystream.com/files/file/1280-kotor-2-community-patch/",
+  "method": "TSLPatcher Mod",
+  "tier": "Graphics Improvement & Bugfix / 1 \\- Essential"
+ },
+ {
+  "title": "Remote Tells Influence",
+  "name": "Remote Tells Influence",
+  "url": "https://www.gamefront.com/games/knights-of-the-old-republic-ii/file/remote-tells-influence",
+  "method": "Loose-File Mod & Patch",
+  "tier": "Mechanics Change / 4 \\- Optional"
+ },
+ {
+  "title": "Better Czerka Salvager",
+  "name": "Fixed / Better Czerka Salvager",
+  "url": "https://deadlystream.com/files/file/2576-fixed-better-czerka-salvager/",
+  "method": "TSLPatcher",
+  "tier": "Bugfix / 2 \\- Recommended"
+ },
+ {
+  "title": "Ultimate HR Textures",
+  "name": "Ultimate High Resolution Texture Pack",
+  "url": "https://www.nexusmods.com/kotor2/mods/1100",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Ultimate Character Overhaul",
+  "name": "Ultimate Character Overhaul",
+  "url": "https://www.nexusmods.com/kotor2/mods/1060",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Ultimate Nar Shaddaa",
+  "name": "Ultimate Nar Shaddaa High Resolution",
+  "url": "https://www.nexusmods.com/kotor2/mods/1101",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Ultimate Dantooine",
+  "name": "Ultimate Dantooine High Resolution",
+  "url": "https://www.nexusmods.com/kotor2/mods/1103",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Ultimate Dxun",
+  "name": "Ultimate Dxun High Resolution",
+  "url": "https://www.nexusmods.com/kotor2/mods/1105",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Ultimate Onderon",
+  "name": "Ultimate Onderon High Resolution",
+  "url": "https://www.nexusmods.com/kotor2/mods/1102",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Ultimate Korriban",
+  "name": "Ultimate Korriban High Resolution",
+  "url": "https://www.nexusmods.com/kotor2/mods/1104",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Ultimate Malachor",
+  "name": "Ultimate Malachor High Resolution",
+  "url": "https://www.nexusmods.com/kotor2/mods/1106",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Korriban Sith Art",
+  "name": "Korriban Sith Art HD",
+  "url": "https://www.nexusmods.com/kotor/mods/1632",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Ritual and Water Textures",
+  "name": "Ritual and Water Textures",
+  "url": "https://deadlystream.com/files/file/2286-freedon-nadds-tomb-ritual-and-water-textures/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "PFHC06 Fix",
+  "name": "PFHC06 Fix",
+  "url": "https://deadlystream.com/files/file/1442-pfhc06-fix/",
+  "method": "Loose-File Mod",
+  "tier": "Bugfix / 3 \\- Suggested"
+ },
+ {
+  "title": "Droid Special Weapons Fix",
+  "name": "Droid Special Weapons Fix",
+  "url": "https://deadlystream.com/files/file/1860-droid-special-weapons-fix-for-tsl-v10/",
+  "method": "TSLPatcher Mod",
+  "tier": "Bugfix / 2 \\- Recommended"
+ },
+ {
+  "title": "Honest Merchant",
+  "name": "Honest Merchant",
+  "url": "https://deadlystream.com/files/file/1904-honest-merchant-tslrcm/",
+  "method": "TSLPatcher Mod",
+  "tier": "Immersion / 4 \\- Optional"
+ },
+ {
+  "title": "JC's Minor Fixes",
+  "name": "JC's Minor Fixes",
+  "url": "https://deadlystream.com/files/file/1215-jcs-minor-fixes-for-k2/",
+  "method": "Loose-File Mod",
+  "tier": "Bugfix & Graphics Improvement & Immersion / 2 \\- Recommended"
+ },
+ {
+  "title": "Maintenance Reskin",
+  "name": "Maintenance Officer Realistic Reskin",
+  "url": "https://deadlystream.com/files/file/165-maintenance-officer-realistic-reskin/",
+  "method": "Loose-File Mod",
+  "tier": "Immersion / 4 \\- Optional"
+ },
+ {
+  "title": "HD Sign Placeable",
+  "name": "PLC\\_Sign",
+  "url": "https://deadlystream.com/files/file/2442-plc_sign/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 3 \\- Suggested"
+ },
+ {
+  "title": "HD Kiosk",
+  "name": "Kiosk HD",
+  "url": "https://deadlystream.com/files/file/2277-kiosk-hd/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 3 \\- Suggested"
+ },
+ {
+  "title": "HD Desk",
+  "name": "PLC\\_Desk",
+  "url": "https://deadlystream.com/files/file/2441-plc_desk/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 3 \\- Suggested"
+ },
+ {
+  "title": "Hires Beam Effects",
+  "name": "Hi-Res Beam Effects",
+  "url": "http://deadlystream.com/files/file/221-hi-res-beam-effects/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Fire and Ice HD",
+  "name": "Fire And Ice HD",
+  "url": "http://deadlystream.com/files/file/454-fire-and-ice-hd-whee/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Animated Energy Shields",
+  "name": "Animated Energy Shields",
+  "url": "https://deadlystream.com/files/file/2193-animated-energy-shields/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Blaster Visual Effects",
+  "name": "Blaster Visual Effects",
+  "url": "https://deadlystream.com/files/file/1272-jcs-blaster-visual-effects-for-k2/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Head Model Fixes",
+  "name": "TSL Head Model Fixes",
+  "url": "http://deadlystream.com/files/file/489-tsl-head-model-fixes/",
+  "method": "Loose-File Mod",
+  "tier": "Bugfix / 2 \\- Recommended"
+ },
+ {
+  "title": "New Holocron Textures",
+  "name": "New Holocron Textures",
+  "url": "http://deadlystream.com/files/file/283-new-texture-of-holocrons-in-the-telos-secret-academy/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 3 \\- Suggested"
+ },
+ {
+  "title": "Thigh-High Boots for Twi'lek",
+  "name": "Thigh-High Boots for Twi'lek",
+  "url": "http://deadlystream.com/files/file/1088-tsl-thigh-high-boots-for-female-twilek-body-modders-resource/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Better Twi'lek Heads",
+  "name": "Better Twi'lek Heads",
+  "url": "https://deadlystream.com/files/file/1432-tsl-better-male-twilek-heads/",
+  "method": "HoloPatcher Mod",
+  "tier": "Appearance Change / 3 \\- Suggested"
+ },
+ {
+  "title": "Twi'lek Male Diversity",
+  "name": "TSL Twi'lek Male NPC Diversity",
+  "url": "https://deadlystream.com/files/file/2242-tsl-twilek-male-npc-diversity/",
+  "method": "HoloPatcher Mod",
+  "tier": "Appearance Change / 3 \\- Suggested"
+ },
+ {
+  "title": "Dahnis Unique Look",
+  "name": "Dahnis Unique Look",
+  "url": "https://deadlystream.com/files/file/2198-dahnis-unique-look/",
+  "method": "HoloPatcher Mod",
+  "tier": "Appearance Change / 3 \\- Suggested"
+ },
+ {
+  "title": "Darth Malak's Armor",
+  "name": "Darth Malak's Armor",
+  "url": "http://www.nexusmods.com/kotor2/mods/9/?",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement & Immersion / 3 \\- Suggested"
+ },
+ {
+  "title": "Supermodel Fix",
+  "name": "Supermodel Fix",
+  "url": "https://deadlystream.com/files/file/1141-jcs-supermodel-fix-for-k2/",
+  "method": "Loose-File Mod",
+  "tier": "Bugfix / 2 \\- Recommended"
+ },
+ {
+  "title": "Worn-Out Mando Armor",
+  "name": "Mandalorian Worn-Out Armor",
+  "url": "https://mega.nz/#!1A4RCLha!Ro2GNVUPRfgot-woqh80jVaukixr-cnUmTdakuc0Ca4",
+  "method": "Loose-File Mod",
+  "tier": "Appearance Change / 2 \\- Recommended"
+ },
+ {
+  "title": "HD NPC Portraits",
+  "name": "HD NPC Portraits",
+  "url": "https://deadlystream.com/files/file/1770-hd-npc-portraits/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "HD PC Portraits",
+  "name": "HD PC Portraits",
+  "url": "https://deadlystream.com/files/file/1769-hd-pc-portraits/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Stylized Portraits TSL",
+  "name": "Stylized Portraits TSL",
+  "url": "https://deadlystream.com/files/file/1977-stylized-portraits-tsl-created-by-tinman888/",
+  "method": "Loose-File Mod",
+  "tier": "Appearance Change / 4 \\- Option"
+ },
+ {
+  "title": "PFHC03 Restoration",
+  "name": "PFHC03 Restoration",
+  "url": "https://deadlystream.com/files/file/2003-effixians-pfhc03-restoration/",
+  "method": "TSLPatcher",
+  "tier": "Restored Content / 2 \\- Recommended"
+ },
+ {
+  "title": "4K Atton",
+  "name": "4k Atton",
+  "url": "http://deadlystream.com/files/file/441-4k-atton/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Atton with Scruff",
+  "name": "Atton Rand with Scruff",
+  "url": "http://deadlystream.com/files/file/528-atton-rand-with-scruff/",
+  "method": "Loose-File Mod",
+  "tier": "Appearance Change / 3 \\- Suggested"
+ },
+ {
+  "title": "Rounder G0-T0",
+  "name": "Rounder G0-T0",
+  "url": "https://www.nexusmods.com/kotor2/mods/1296",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Dark Harbinger",
+  "name": "Dark Harbinger",
+  "url": "https://mega.nz/#!kARxFSbS!wVaTMHT3LZ1Z2nFzjCiattphsim1p-0ReALIcb9h8pQ",
+  "method": "Loose-File Mod",
+  "tier": "Appearance Change, Bugfix & Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "HD Vrook",
+  "name": "HD Vrook",
+  "url": "https://deadlystream.com/files/file/1504-vrook-hd-international-global-mod/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "HD Darth Nihilus",
+  "name": "HD Darth Nihilus",
+  "url": "http://deadlystream.com/files/file/367-darth-sapiens-presents-hd-darth-nihilus/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Darth Sion Remake",
+  "name": "Darth Sion Remake",
+  "url": "https://deadlystream.com/files/file/1244-darth-sion-remake/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Detran's Revan",
+  "name": "Detran's Revan",
+  "url": "https://deadlystream.com/files/file/2350-detrans-darth-revan/#",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Lore-Friendly Mandalore",
+  "name": "Lore-Friendly Mandalore Mask",
+  "url": "https://deadlystream.com/files/file/1848-expanded-lore-friendly-mandalores-ma<REDACTED_API_KEY>/",
+  "method": "Loose-File Mod",
+  "tier": "Immersion & Appearance Change / 3 \\- Suggested"
+ },
+ {
+  "title": "Visas Reduced Model Clipping",
+  "name": "Visas Reduced Model Clipping",
+  "url": "https://deadlystream.com/files/file/2299-visas-reduced-model-clipping/",
+  "method": "Loose-File Mod",
+  "tier": "Bugfix / 3 \\- Suggested"
+ },
+ {
+  "title": "HD Visas Marr",
+  "name": "HD Visas Marr",
+  "url": "http://deadlystream.com/files/file/519-darth-sapiens-presents-hd-2k-visas-marr/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Mira Unpoofed",
+  "name": "Mira Unpoofed",
+  "url": "https://deadlystream.com/files/file/1733-tsl-mira-unpoofed/",
+  "method": "Loose-File Mod",
+  "tier": "Appearance Change / 4 \\- Optional"
+ },
+ {
+  "title": "T3M4 HD 2K",
+  "name": "T3M4 HD 2K",
+  "url": "http://deadlystream.com/files/file/514-darth-sapiens-presents-t3m4-hd-2k/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "HD Astromechs",
+  "name": "Refurbished Astromech Droids",
+  "url": "http://deadlystream.com/files/file/971-refurbished-astromech-droids/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "War Droid HD",
+  "name": "War Droid Mk.1",
+  "url": "https://deadlystream.com/files/file/2188-war-droid-mark-i-hd/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "HD Duros",
+  "name": "Duros HD",
+  "url": "https://deadlystream.com/files/file/2252-duros-hd/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "HD Ithorians",
+  "name": "Ithorians HD",
+  "url": "https://deadlystream.com/files/file/2382-ithorian-hd/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "N\\_oldAMH01 HD",
+  "name": "N\\_oldAMH01 HD",
+  "url": "https://deadlystream.com/files/file/2806-n_oldamh01-hd/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Canonical Jedi Exile",
+  "name": "Canonical Jedi Exile",
+  "url": "http://deadlystream.com/files/file/170-canonical-jedi-exile/",
+  "method": "Loose-File Mod",
+  "tier": "Appearance Change / 4 \\- Optional"
+ },
+ {
+  "title": "Lightsaber Visual Effects",
+  "name": "JC's Lightsaber Visual Effects",
+  "url": "https://deadlystream.com/files/file/1317-jcs-lightsaber-visual-effects-for-k2/",
+  "method": "Loose-File Mod",
+  "tier": "Appearance Change & Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Lightsaber Hilt Variety",
+  "name": "Enhanced Lightsaber Hilt Variety",
+  "url": "https://deadlystream.com/files/file/2794-enhanced-lightsaber-hilt-variety/",
+  "method": "Loose-File Mod",
+  "tier": "Appearance Change & Graphics Improvement / 1 \\- Essential"
+ },
+ {
+  "title": "Random Panels",
+  "name": "KOTOR 2 Random Panels",
+  "url": "https://deadlystream.com/files/file/2588-kotor2-random-panels/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 3 \\- Suggested"
+ },
+ {
+  "title": "Neglected Computer Panel",
+  "name": "Neglected Computer Panel",
+  "url": "https://deadlystream.com/files/file/2063-neglected-computer-panel/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Improved Peragus Asteroids",
+  "name": "Improved Peragus Asteroids",
+  "url": "http://deadlystream.com/files/file/321-improved-peragus-asteroid-fields/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Swoop Monitor Replacement",
+  "name": "Swoop Monitor Replacement Pack",
+  "url": "https://deadlystream.com/files/file/1252-tsl-swoop-monitors-replacement-pack/",
+  "method": "Loose-File Mod",
+  "tier": "Immersion / 4 \\- Optional"
+ },
+ {
+  "title": "HD Terminal Texture",
+  "name": "Terminal Texture",
+  "url": "https://deadlystream.com/files/file/1925-terminal-texture/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Animated Computer Panel",
+  "name": "Animated Computer Panel",
+  "url": "https://deadlystream.com/files/file/1385-tsl-animated-computer-panel/",
+  "method": "TSLPatcher Mod",
+  "tier": "Graphics Improvement / 3 \\- Suggested"
+ },
+ {
+  "title": "HD Workbench",
+  "name": "RepTab HD",
+  "url": "https://deadlystream.com/files/file/2222-reptab-hd/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 3 \\- Suggested"
+ },
+ {
+  "title": "Backdrop Improvements",
+  "name": "TSL Backdrop Improvements",
+  "url": "http://deadlystream.com/files/file/949-tsl-backdrop-improvements/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Citadel Station Backdrop",
+  "name": "JC's Citadel Station Backdrop",
+  "url": "https://deadlystream.com/files/file/1217-jcs-citadel-station-backdrop/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "HQ Skyboxes II",
+  "name": "HQ Skyboxes II",
+  "url": "https://deadlystream.com/files/file/1793-high-quality-skyboxes-ii/",
+  "method": "TSLPatcher Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Ebon Hawk Cockpit Upgrade I",
+  "name": "Ebon Hawk Cockpit Upgrade (LEH\\_Scre01)",
+  "url": "https://deadlystream.com/files/file/2258-ebon-hawk-cockpit-upgrade-leh_scre01-more-subtle-version/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 3 \\- Suggested"
+ },
+ {
+  "title": "Ebon Hawk Cockpit Upgrade II",
+  "name": "Ebon Hawk Cockpit Upgrade (LEH\\_Scre02)",
+  "url": "https://deadlystream.com/files/file/2247-ebon-hawk-cockpit-upgrade-leh_scre02/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 3 \\- Suggested"
+ },
+ {
+  "title": "Spark Effect",
+  "name": "Spark Effect \\- Ebon Hawk",
+  "url": "https://deadlystream.com/files/file/2314-spark-effect-ebon-hawk/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Transparent Cockpit Windows",
+  "name": "Transparent Cockpit Windows TSL",
+  "url": "https://deadlystream.com/files/file/2355-transparent-cockpit-windows-for-tsl/",
+  "method": "TSLPatcher Mod",
+  "tier": "Graphics Improvement / 3 \\- Suggested"
+ },
+ {
+  "title": "HD Cockpit Skyboxes",
+  "name": "HD Cockpit Skyboxes",
+  "url": "http://deadlystream.com/files/file/931-hd-cockpit-skyboxes/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "FTL Loop",
+  "name": "FTL Hyperspace Loop",
+  "url": "https://www.nexusmods.com/kotor2/mods/1161?tab=description",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Aleema Keto's Robe Fix",
+  "name": "Aleema Keto's Robe Description Correction",
+  "url": "http://deadlystream.com/files/file/842-aleema-ketos-robe-description-correction/",
+  "method": "Loose-File Mod",
+  "tier": "Immersion / 4 \\- Optional"
+ },
+ {
+  "title": "Short-Term Memory Fix",
+  "name": "Vaklu Short-Term Memory Fix",
+  "url": "https://deadlystream.com/files/file/2654-vaklu-short-term-memory-fix/",
+  "method": "HoloPatcher Mod",
+  "tier": "Immersion / 3 \\- Suggested"
+ },
+ {
+  "title": "Onderon News Makes Sense",
+  "name": "Onderon News Make Sense",
+  "url": "https://deadlystream.com/files/file/2655-onderon-news-make-sense/",
+  "method": "HoloPatcher Mod",
+  "tier": "Bugfix / 3 \\- Suggested"
+ },
+ {
+  "title": "Hawk Downloadable Map",
+  "name": "Ebon Hawk Downloadable Map",
+  "url": "https://deadlystream.com/files/file/1406-tsl-ebon-hawk-downloadable-map/",
+  "method": "HoloPatcher Mod",
+  "tier": "Immersion / 4 \\- Optional"
+ },
+ {
+  "title": "Kinrath Egg Crystal Drop",
+  "name": "Kinrath Egg Bash Crystal Drop Fix",
+  "url": "http://deadlystream.com/files/file/167-kinrath-egg-bash-crystal-drop/",
+  "method": "Loose-File Mod",
+  "tier": "Immersion / 3 \\- Suggested"
+ },
+ {
+  "title": "Thorium Charge Mod",
+  "name": "Thorium Charge Mod",
+  "url": "http://deadlystream.com/files/file/147-thorium-charge-mod/",
+  "method": "Loose-File Mod",
+  "tier": "Added Content / 2 \\- Recommended"
+ },
+ {
+  "title": "Kill the Ithorian",
+  "name": "Kill the Ithorian",
+  "url": "http://deadlystream.com/files/file/10-kill-the-ithorian/",
+  "method": "Loose-File Mod",
+  "tier": "Immersion / 3 \\- Suggested"
+ },
+ {
+  "title": "Red Floating Lightsabers",
+  "name": "Red Floating Lightsabers",
+  "url": "https://deadlystream.com/files/file/2635-red-floating-lightsabers/",
+  "method": "Loose-File Mod",
+  "tier": "Appearance Change & Bugfix / 2 \\- Recommended"
+ },
+ {
+  "title": "Mira or Hanharr",
+  "name": "Choose Mira or Hanharr",
+  "url": "http://deadlystream.com/files/file/108-choose-mira-or-hanharr/",
+  "method": "Loose-File Mod",
+  "tier": "Immersion & Mechanics Change / 1 \\- Essential"
+ },
+ {
+  "title": "Kreia's Fall Cutscene",
+  "name": "Kreia's Fall Ingame Cutscene",
+  "url": "https://deadlystream.com/files/file/1228-kreias-fall-cutscene-in-game/",
+  "method": "TSLPatcher Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "PartySwap",
+  "name": "PartySwap",
+  "url": "https://deadlystream.com/files/file/544-partyswap/",
+  "method": "HoloPatcher Mod",
+  "tier": "Immersion & Mechanics Change / 1 \\- Essential"
+ },
+ {
+  "title": "Extended Enclave",
+  "name": "Extended Enclave",
+  "url": "http://deadlystream.com/files/file/428-extended-enclave-tslrcm-add-on/",
+  "method": "TSLPatcher Mod",
+  "tier": "Restored Content / 1 \\- Essential"
+ },
+ {
+  "title": "PartySwap-EE Compatch",
+  "name": "PartySwap/Extended Enclave Compatch",
+  "url": "https://deadlystream.com/files/file/1304-partyswap-and-extended-enclave-compatibility-patch/",
+  "method": "TSLPatcher Mod",
+  "tier": "Patch / 1 \\- Essential"
+ },
+ {
+  "title": "Extended Korriban Arrival",
+  "name": "Extended Korriban Arrival",
+  "url": "http://deadlystream.com/files/file/250-extended-korriban-arrival/",
+  "method": "TSLPatcher Mod",
+  "tier": "Restored Content / 3 \\- Suggested"
+ },
+ {
+  "title": "Prologue Item Recovery",
+  "name": "Prologue Item Recovery",
+  "url": "https://deadlystream.com/files/file/2211-prologue-item-recovery/",
+  "method": "TSLPatcher Mod",
+  "tier": "Immersion / 2 \\- Recommended"
+ },
+ {
+  "title": "Balance Tweak Pack",
+  "name": "Balance Tweak Pack",
+  "url": "https://deadlystream.com/files/file/1790-balance-tweak-pack/",
+  "method": "TSLPatcher Mod",
+  "tier": "Mechanics Change & Patch / 2 \\- Recommended"
+ },
+ {
+  "title": "Mines Overhaul",
+  "name": "Mines Overhaul",
+  "url": "https://deadlystream.com/files/file/2753-mines-overhaul-tsl/",
+  "method": "HoloPatcher Mod",
+  "tier": "Mechanics Change / 2 \\- Recommended"
+ },
+ {
+  "title": "No Health Regeneration",
+  "name": "No Health Regeneration",
+  "url": "https://deadlystream.com/files/file/2530-no-health-regeneration/",
+  "method": "HoloPatcher Mod",
+  "tier": "Mechanics Change / 2 \\- Recommended"
+ },
+ {
+  "title": "Thematic Sith Lords",
+  "name": "Thematic Sith Lords",
+  "url": "https://deadlystream.com/files/file/1535-thematic-sith-lords/",
+  "method": "TSLPatcher Mod",
+  "tier": "Mechanics Change / 2 \\- Recommended"
+ },
+ {
+  "title": "Thematic Jedi Masters",
+  "name": "Thematic Jedi Masters",
+  "url": "https://deadlystream.com/files/file/2633-thematic-jedi-masters/",
+  "method": "TSLPatcher Mod",
+  "tier": "Mechanics Change / 2 \\- Recommended"
+ },
+ {
+  "title": "Better Disciple Meditation",
+  "name": "Better Disciple Meditation",
+  "url": "https://deadlystream.com/files/file/2612-better-disciple-meditation/",
+  "method": "TSLPatcher Mod",
+  "tier": "Mechanics Change / 2 \\- Recommended"
+ },
+ {
+  "title": "Bao-Dur & Heavy Armor",
+  "name": "Bao-Dur Can Wear Heavy Armor",
+  "url": "https://deadlystream.com/files/file/2189-bao-dur-can-wear-heavy-armor/",
+  "method": "TSLPatcher Mod",
+  "tier": "Bugfix & Immersion / 2 \\- Recommended"
+ },
+ {
+  "title": "JC's Crystal Attunement",
+  "name": "JC's Crystal Attunement",
+  "url": "https://deadlystream.com/files/file/2269-jcs-crystal-attunement-for-k2/",
+  "method": "TSLPatcher",
+  "tier": "Mechanics Change, Bugfix & Immersion / 2 \\- Recommended"
+ },
+ {
+  "title": "Jekk'Jekk'Tarr Thugs",
+  "name": "Better Jekk'Jekk'Tarr Thugs",
+  "url": "https://deadlystream.com/files/file/2684-better-jekkjekk-tarr-thugs/",
+  "method": "HoloPatcher",
+  "tier": "Immersion / 2 \\- Recommended"
+ },
+ {
+  "title": "Logical Jekk'Jekk Tarr",
+  "name": "Logical Jekk'Jekk'Tarr",
+  "url": "https://deadlystream.com/files/file/2790-logical-jekkjekk-tarr/",
+  "method": "HoloPatcher",
+  "tier": "Bugfix & Immersion / 2 \\- Recommended"
+ },
+ {
+  "title": "Mira's Vanilla Escape",
+  "name": "Mira's Vanilla Escape for TSLRCM",
+  "url": "https://deadlystream.com/files/file/2671-miras-vanilla-escape-for-tslrcm/",
+  "method": "TSLPatcher",
+  "tier": "Restored Content / 2 \\- Recommended"
+ },
+ {
+  "title": "Kreia's Longsword",
+  "name": "Kreia's Lightsaber/Longsword",
+  "url": "https://deadlystream.com/files/file/1538-kreias-lightsaber-long-sword/",
+  "method": "TSLPatcher Mod",
+  "tier": "Immersion / 3 \\- Suggested"
+ },
+ {
+  "title": "Harbinger Performance Fix",
+  "name": "Harbinger Arrival Performance Enhancement",
+  "url": "https://deadlystream.com/files/file/2027-harbingers-arrival-performance-enhancement-for-tslrcm/",
+  "method": "TSLPatcher Mod",
+  "tier": "Bugfix / 2 \\- Recommended"
+ },
+ {
+  "title": "Visas VO Tweak",
+  "name": "Visas Voiceover Tweak",
+  "url": "http://deadlystream.com/files/file/431-nihilusvisas-scene-vo-tweak/",
+  "method": "Loose-File Mod",
+  "tier": "Immersion / 3 \\- Suggested"
+ },
+ {
+  "title": "Sion and a Male Exile",
+  "name": "Darth Sion and the Male Exile",
+  "url": "http://deadlystream.com/files/file/996-darth-sion-and-male-exile-mod/",
+  "method": "HoloPatcher Mod",
+  "tier": "Immersion / 2 \\- Recommended"
+ },
+ {
+  "title": "Assassins with Lightsabers",
+  "name": "Sith Assassins with Lightsabers",
+  "url": "https://deadlystream.com/files/file/2631-sith-assassins-with-lightsabers/",
+  "method": "HoloPatcher",
+  "tier": "Mechanics Change / 2 \\- Recommended"
+ },
+ {
+  "title": "True Sith Assassins",
+  "name": "True Sith Assassins",
+  "url": "https://deadlystream.com/files/file/2649-true-sith-assassins-awareness-restoration/",
+  "method": "Multi-Run HoloPatcher",
+  "tier": "Mechanics Change & Immersion / 2 \\- Recommended"
+ },
+ {
+  "title": "For Mandalore!",
+  "name": "For Mandalore!",
+  "url": "https://deadlystream.com/files/file/2666-for-mandalore/",
+  "method": "HoloPatcher",
+  "tier": "Mechanics Change & Immersion / 3 \\- Suggested"
+ },
+ {
+  "title": "Peragus Medical Bay Enhancement",
+  "name": "Peragus Medical Bay Enhancement",
+  "url": "https://deadlystream.com/files/file/2513-peragus-medical-bay-enhancement/",
+  "method": "TSLPatcher",
+  "tier": "Immersion / 2 \\- Recommended"
+ },
+ {
+  "title": "HQ Blasters",
+  "name": "High Quality Blasters",
+  "url": "http://deadlystream.com/files/file/915-high-quality-blasters/",
+  "method": "TSLPatcher Mod",
+  "tier": "Graphics Improvement / 1 \\- Essential"
+ },
+ {
+  "title": "Droid Model Fix",
+  "name": "Droid Models Animation Fix",
+  "url": "https://deadlystream.com/files/file/2748-droid-models-animation-fix/",
+  "method": "Loose-File Mod",
+  "tier": "Bugfix / 2 \\- Recommended"
+ },
+ {
+  "title": "Quarterstaff Replacements",
+  "name": "Quarterstaff Replacement Pack",
+  "url": "http://deadlystream.com/files/file/218-quarterstaff-replacement-pack/",
+  "method": "TSLPatcher Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Upscaled Icon Overhaul",
+  "name": "AI Upscaled Icon Overhaul",
+  "url": "https://deadlystream.com/files/file/1536-tsl-ai-upscaled-icon-overhaul/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Rescaled Trandoshans",
+  "name": "Rescaled Trandoshans",
+  "url": "https://deadlystream.com/files/file/946-re-scaled-trandoshans/",
+  "method": "TSLPatcher Mod",
+  "tier": "Immersion / 4 \\- Optional"
+ },
+ {
+  "title": "Visually Repair HK",
+  "name": "Visually Repair HK-47",
+  "url": "https://deadlystream.com/files/file/1434-visually-repair-hk-47/",
+  "method": "TSLPatcher Mod",
+  "tier": "Added Content, Appearance Change & Immersion / 2 \\- Recommended"
+ },
+ {
+  "title": "Expanded Ending",
+  "name": "TSL Expanded Ending",
+  "url": "https://deadlystream.com/files/file/2672-tsl-expanded-ending/",
+  "method": "TSLPatcher Mod",
+  "tier": "Restored Content & Immersion / 1 \\- Essential"
+ },
+ {
+  "title": "Consistent Bastila Recognition",
+  "name": "Consistent Bastila Recognition",
+  "url": "https://deadlystream.com/files/file/2695-consistent-bastila-recognition/",
+  "method": "HoloPatcher Mod",
+  "tier": "Immersion / 2 \\- Recommended"
+ },
+ {
+  "title": "Handmaiden Fit Model",
+  "name": "Handmaiden \\- Fit and Athletic",
+  "url": "http://deadlystream.com/files/file/846-handmaiden-fit-and-athletic/",
+  "method": "TSLPatcher Mod & Loose-File Patch",
+  "tier": "Appearance Change / 2 \\- Recommended"
+ },
+ {
+  "title": "JC's Handmaiden Sisters",
+  "name": "JC's Handmaiden Sisters",
+  "url": "https://deadlystream.com/files/file/810-jcs-handmaiden-sisters/",
+  "method": "TSLPatcher Mod",
+  "tier": "Restored Content & Immersion / 2 \\- Recommended"
+ },
+ {
+  "title": "Replacement Loadscreens",
+  "name": "Replacement Loading Screens",
+  "url": "https://deadlystream.com/files/file/1255-replacement-loading-screens-for-kotor2-original-pack-with-or-without-tslrcm-part-1/",
+  "method": "Loose-File Mod",
+  "tier": "Graphical Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Vibrocutter Changes",
+  "name": "Vibrocutter Changes",
+  "url": "https://deadlystream.com/files/file/2670-vibrocutter-changes/",
+  "method": "HoloPatcher Mod",
+  "tier": "Immersion / 4 \\- Optional"
+ },
+ {
+  "title": "Peragus Monitor Adjust",
+  "name": "Peragus Large Monitor Adjustment",
+  "url": "http://deadlystream.com/files/file/317-peragus-large-monitor-adjustment/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 3 \\- Suggested"
+ },
+ {
+  "title": "Replacement Peragus II",
+  "name": "Replacement Peragus II Artwork",
+  "url": "http://deadlystream.com/files/file/361-replacement-peragus-ii-artwork-by-trench/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 3 \\- Suggested"
+ },
+ {
+  "title": "TSL Galaxymap Fixpack",
+  "name": "TSL Galaxy Map Fix Pack",
+  "url": "http://deadlystream.com/files/file/1057-tsl-galaxy-map-fix-pack/",
+  "method": "TSLPatcher Mod",
+  "tier": "Graphics Improvement & Immersion / 3 \\- Suggested"
+ },
+ {
+  "title": "Fixed Hologram Models",
+  "name": "Fixed Hologram Models & Admiralty Redux",
+  "url": "https://deadlystream.com/files/file/1201-fixed-hologram-models-and-admiralty-redux-for-tslrcm/",
+  "method": "TSLPatcher Mod",
+  "tier": "Bugfix & Graphics Improvement & Appearance Change / 1 \\- Essential"
+ },
+ {
+  "title": "Relighting TSL",
+  "name": "Relighting TSL",
+  "url": "https://deadlystream.com/files/file/2752-relighting-tsl-early-release/",
+  "method": "Loose-File Mod",
+  "tier": "Bugfix & Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Companion Clothes",
+  "name": "Companion Starting Armors",
+  "url": "https://deadlystream.com/files/file/2145-k2-companion-starting-armors/",
+  "method": "TSLPatcher Mod",
+  "tier": "Immersion / 3 \\- Suggested"
+ },
+ {
+  "title": "Improved Enlightenment/Corruption",
+  "name": "Improved LS Enlightenment & DS Corruption Feats",
+  "url": "https://deadlystream.com/files/file/2577-improved-ls-enlightenment-ds-corruption-feats/",
+  "method": "Loose-File Mod",
+  "tier": "Mechanics Change / 2 \\- Recommended"
+ },
+ {
+  "title": "Repair Affects Stun Droid",
+  "name": "Repair Affects Stun Droid",
+  "url": "https://deadlystream.com/files/file/2436-repair-affects-stun-droid-tsl/",
+  "method": "TSLPatcher Mod",
+  "tier": "Mechanics Change / 2 \\- Recommended"
+ },
+ {
+  "title": "Improved Force Sight",
+  "name": "Improved Force Sight",
+  "url": "https://deadlystream.com/files/file/2651-improved-force-sight/",
+  "method": "HoloPatcher Mod",
+  "tier": "Mechanics Change / 2 \\- Recommended"
+ },
+ {
+  "title": "Alignment Affects Force Powers",
+  "name": "Alignment Affects Force Powers",
+  "url": "https://deadlystream.com/files/file/2815-alignment-affects-force-powers-tsl/",
+  "method": "TSLPatcher",
+  "tier": "Mechanics Change & Immersion / 1 \\- Essential"
+ },
+ {
+  "title": "Ultimate Character Overhaul Patches",
+  "name": "Ultimate Character Overhaul Patches",
+  "url": "https://www.nexusmods.com/kotor2/mods/1060?tab=files",
+  "method": "Loose-File Mod",
+  "tier": "Patch & Graphics Improvement / 1 \\- Essential"
+ },
+ {
+  "title": "Bao-Dur/Darth Maul",
+  "name": "Bao-Dur/Darth Maul",
+  "url": "https://mega.nz/#!BJgCDJLY!miLH-LcFEgiRWlmfWixicFdn1o_uoFHb76g9NOo0CHM",
+  "method": "Loose-File Mod",
+  "tier": "Appearance Change / 3 \\- Suggested"
+ },
+ {
+  "title": "Realistic Visual Effects",
+  "name": "Realistic Visual Effects",
+  "url": "http://deadlystream.com/files/file/735-realistic-visual-effects/",
+  "method": "TSLPatcher Mod",
+  "tier": "Appearance Change / 2 \\- Recommended"
+ },
+ {
+  "title": "Remove Duplicate TGA/TPC",
+  "name": "Remove Duplicate TGA/TPC",
+  "url": "https://www.nexusmods.com/kotor/mods/1384",
+  "method": ".bat Patcher / .sh script",
+  "tier": "Patch / 1 \\- Essential"
+ },
+ {
+  "title": "TOMB",
+  "name": "Thematic Obscured Mausoleum Burial",
+  "url": "https://deadlystream.com/files/file/2663-thematic-obscured-mausoleum-burial/",
+  "method": "TSLPatcher",
+  "tier": "Mechanics Change / 2 \\- Recommended"
+ },
+ {
+  "title": "Character Textures & Model Fixes",
+  "name": "Character Textures & Model Fixes",
+  "url": "https://deadlystream.com/files/file/2660-4x-upscale-character-textures-model-fixes-tsl/",
+  "method": "Loose-File (with optional automation)",
+  "tier": "Graphics Improvement / 1 \\- Essential"
+ },
+ {
+  "title": "Main Menu Fix",
+  "name": "Main Menu Fix for Widescreen",
+  "url": "https://deadlystream.com/files/file/1138-tsl-main-menu-model-fix-for-widescreen/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement & Bugfix / 3 \\- Suggested"
+ },
+ {
+  "title": "K2 Cutscenes Rescaled",
+  "name": "K2 Cutscenes Rescaled",
+  "url": "https://deadlystream.com/files/file/2503-k2-cutscenes-rescaled/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 1 \\- Essential"
+ },
+ {
+  "title": "K2 Remastered Cutscenes",
+  "name": "KOTOR 2 Remastered Cutscenes",
+  "url": "https://www.nexusmods.com/kotor2/mods/1066/",
+  "method": "Loose-File Components, possible .bat patcher",
+  "tier": "Graphics Improvement / 1 \\- Essential"
+ },
+ {
+  "title": "Loading Screen Rescaled",
+  "name": "K2 Loading Screen Rescaled",
+  "url": "https://deadlystream.com/files/file/2622-k2-loading-screen-rescaled/",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 4 \\- Optional"
+ },
+ {
+  "title": "Workbench Camera Tweak",
+  "name": "Workbench Upgrade Screen Camera Tweak",
+  "url": "https://deadlystream.com/files/file/1743-workbench-upgrade-screen-camera-tweak-for-tsl/",
+  "method": "Loose-File Mod",
+  "tier": "Appearance Change / 3 \\- Suggested"
+ },
+ {
+  "title": "Upscaled Maps",
+  "name": "Upscaled Maps",
+  "url": "https://www.nexusmods.com/kotor2/mods/1086",
+  "method": "Loose-File Mod",
+  "tier": "Graphics Improvement / 2 \\- Recommended"
+ },
+ {
+  "title": "Crash After Character Creation",
+  "name": null,
+  "url": null,
+  "method": null,
+  "tier": null
+ },
+ {
+  "title": "Character Stuck After Combat",
+  "name": null,
+  "url": null,
+  "method": null,
+  "tier": null
+ },
+ {
+  "title": "Swoop Racing",
+  "name": null,
+  "url": null,
+  "method": null,
+  "tier": null
+ },
+ {
+  "title": "Dialogue Skipping",
+  "name": null,
+  "url": null,
+  "method": null,
+  "tier": null
+ }
+]

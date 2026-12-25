@@ -1,0 +1,1 @@
+Drag the file from the folder that corresponds to your resolution into the override folder for KOTOR 1.
